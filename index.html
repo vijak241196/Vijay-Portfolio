@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vijayakumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1 class="logo">Vijayakumar</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hello, I'm <span>Vijayakumar</span></h2>
+      <p>Aspiring Developer | Tech Enthusiast</p>
+      <button onclick="scrollToSection('contact')">Contact Me</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hi, I’m Vijayakumar. I am passionate about technology, web development,
+      and creating impactful solutions through code. I enjoy learning new skills and
+      working on exciting projects.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Project 1</h3>
+        <p>A brief description of your project goes here.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project 2</h3>
+        <p>A brief description of your project goes here.</p>
+      </div>
+      <div class="project-card">
+        <h3>Project Overview</h3>
+        <p></p>
+      </div>
+    </div>
+
+    <!-- Google Slides Link -->
+    <div class="project-slides">
+      <a href="https://docs.google.com/presentation/d/1wZv_5dxVXAQaEbpU0YqMpMDnuiFONKUUoQGMp0MUGN0/edit?usp=sharing" target="_blank">
+        <button>View My Presentation</button>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Vijay. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+
+</html>
